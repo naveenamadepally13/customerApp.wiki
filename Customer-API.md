@@ -10,7 +10,7 @@
 
 ### Assignment Objective:
 
-The purpose of this assignment is to develop a CRUD API for to perform CRUD operations on Customers Data stored in JSON.
+The purpose of this assignment is to develop a CRUD API to perform CRUD operations on Customers Data stored in JSON.
 
 ### Languages Used:
 
@@ -26,7 +26,7 @@ Node, Express, Yargs, Lodash
 
 ### Introduction:
 
-The API will have  
+The API will allow to create, read, update and delete customer's data. All the operations will be performed on the data stored in JSON.
 
 ### Design/Implementation:
 
