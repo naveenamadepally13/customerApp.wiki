@@ -30,28 +30,16 @@ The API will allow to create, read, update and delete customer's data. All the o
 
 ### Design/Implementation:
 
-**Develop Ionic Application:**
+**Develop Customer API using Express framework:**
 
-In order to create a Ionic Application we have followed below steps:
-1. Create ionic project using command: **ionic start ionicApplication tabs**.
-2. Created new pages using command: **ionic generate page login**. 
-3. Navigate to project directory: **cd ionicApplication**
-6. In order to run the ionic project on browser run the command: ionic serve. It will build the app and will start the web server on port 4200. To open the application on browser we used URL: http://localhost:4200/
-7. In order to run the app in emulator run below commands:
-
-   **ionic cordova platform add android**
-
-   **ionic build android**
-
-   **ionic cordova run android**
-
-8. Barcode scanning requires camera feature. So the app has to be installed on the mobile too.
-
-9. For storing the data google firebase is used. Installed goggle firebase by running the below commands:
-   **npm install firebase  angularfire2 --save**
-
-We have created an account on Firebase and from Firebase console we get the configurations with registered API key. These configurations are added in **app.module.ts** file in const config{} object.
-It is initialized in app.module.ts file as follows **AngularFireModule.initializeApp(config)]**
+In order to develop API we have followed below steps:
+1. Verifies Node JS installation by checking version using command: **npm -v**
+2. Created new customerapp directory by using command: **npm init**. This will create package.json and package-lock.json
+3. Installed Express : **npm install express --save**. This dependency will be added in package
+4. Installed package ladash: **npm i --save lodash**
+5. Installed package yargs: **npm i yargs --save**
+6. Created two JS files **index.js** and **customers.js** file. Index.js is the entry point for API.
+7. Created **customers.json** file to store data of customers
 
 **UI Design:**
 
@@ -60,10 +48,25 @@ No UI.
 **JavaScript Code:**
 
 **index.js:**
+This is the entry file for performing CRUD operations. We have defined Customer's ID, Name and email as three input parameters and assigned alias for this parameters for the user to pass values. Yargs is used for reading and parsing arguments passed in command line. 
 
+User will have five commands to perform different operations: add, read, update, delete and list commands. 
+Following are the commands to perform operations:
+
+ADD: **node index.js add -i <customer_id> -n <customer_name> -e <customer_email>**
+Read: **node index.js read -e <customer_email>**
+Update: **node index.js update -e <customer_email> -n <customer_name>**
+Delete: **node index.js delete -e <customer_email>**
+List: **node index.js list**
+
+While reading the command line we are checking the command name and calling the respective methods in **customers.js** file to perform operation.
+
+Below is the screenshot of the file.
 
 **customer.js:**
+This file contains all the methods for performing CRUD operations. This is the file interacting with JSON to add, update, read and delete data. CRUD methods created in this file are exported to make methods accessible in index.js file.
 
+Below is the screenshot of the file.
 
 **Input:**
 
@@ -75,34 +78,30 @@ No UI.
 
 **Validation:**
 
-Following are the validations added in the API
+While adding new customer to JSON, we are first checking if the customer with same details is already exist in the JSON. If not, we will add the customer to JSON.
 
 
 **Contribution**
 
 **Naveena Madepally -17**
 
-1.Setup the ionic project.
+1.Setup the project repository.
 
-2.Created scanner page and implemented ionic cordova barcode plugin.
+2.Implemented Update, delete and log methods
 
-3.Saving and retrieving the barcode results using firebase.
+3.
 
 4.Documentation.
 
 **Neha Navgale - 19**
 
-1.Created and implemented login and registration pages.
+1.Setup the APP and basic installations.
 
-2.Added firebase configuration.
+2.Implemented add, read and list methods.
 
-3.Saving registration details in firebase.
+3.
 
-4.Validating logged in user with firebase.
-
-6.Created service to store loggedin user's details.
-
-5.Documentation.
+4.Documentation
 
 **Conclusion:**
 
