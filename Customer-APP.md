@@ -54,9 +54,13 @@ User will have five commands to perform different operations: add, read, update,
 Following are the commands to perform operations:
 
 ADD: **node index.js add -i <customer_id> -n <customer_name> -e <customer_email>**
+
 Read: **node index.js read -e <customer_email>**
+
 Update: **node index.js update -e <customer_email> -n <customer_name>**
+
 Delete: **node index.js delete -e <customer_email>**
+
 List: **node index.js list**
 
 While reading the command line we are checking the command name and calling the respective methods in **customers.js** file to perform operation.
