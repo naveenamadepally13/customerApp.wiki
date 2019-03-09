@@ -10,7 +10,7 @@
 
 ### Assignment Objective:
 
-The purpose of this assignment is to develop a CRUD API to perform CRUD operations on Customers Data stored in JSON.
+The purpose of this assignment is to develop a Customer APP to perform CRUD operations on Customers Data stored in JSON.
 
 ### Languages Used:
 
@@ -26,11 +26,11 @@ Node, Express, Yargs, Lodash
 
 ### Introduction:
 
-The API will allow to create, read, update and delete customer's data. All the operations will be performed on the data stored in JSON.
+The APP will allow to create, read, update and delete customer's data. All the operations will be performed on the data stored in JSON.
 
 ### Design/Implementation:
 
-**Develop Customer API using Express framework:**
+**Develop Customer APP using Express framework:**
 
 In order to develop API we have followed below steps:
 1. Verifies Node JS installation by checking version using command: **npm -v**
@@ -38,7 +38,7 @@ In order to develop API we have followed below steps:
 3. Installed Express : **npm install express --save**. This dependency will be added in package
 4. Installed package ladash: **npm i --save lodash**
 5. Installed package yargs: **npm i yargs --save**
-6. Created two JS files **index.js** and **customers.js** file. Index.js is the entry point for API.
+6. Created two JS files **index.js** and **customers.js** file. Index.js is the entry point for APP.
 7. Created **customers.json** file to store data of customers
 
 **UI Design:**
@@ -47,7 +47,7 @@ No UI.
 
 **JavaScript Code:**
 
-**index.js:**
+**Index.js:**
 This is the entry file for performing CRUD operations. We have defined Customer's ID, Name and email as three input parameters and assigned alias for this parameters for the user to pass values. Yargs is used for reading and parsing arguments passed in command line. 
 
 User will have five commands to perform different operations: add, read, update, delete and list commands. 
@@ -63,7 +63,7 @@ While reading the command line we are checking the command name and calling the 
 
 Below is the screenshot of the file.
 
-**customer.js:**
+**Customer.js:**
 This file contains all the methods for performing CRUD operations. This is the file interacting with JSON to add, update, read and delete data. CRUD methods created in this file are exported to make methods accessible in index.js file.
 
 Below is the screenshot of the file.
