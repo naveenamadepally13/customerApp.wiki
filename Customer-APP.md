@@ -66,24 +66,67 @@ List: **node index.js list**
 While reading the command line we are checking the command name and calling the respective methods in **customers.js** file to perform operation.
 
 Below is the screenshot of the file.
+![index](https://github.com/naveenamadepally13/customerApp/blob/master/Screenshots/indexJS1.png)
+
+![index](https://github.com/naveenamadepally13/customerApp/blob/master/Screenshots/indexJS2.png)
 
 **Customer.js:**
 This file contains all the methods for performing CRUD operations. This is the file interacting with JSON to add, update, read and delete data. CRUD methods created in this file are exported to make methods accessible in index.js file.
 
 Below is the screenshot of the file.
+![customer](https://github.com/naveenamadepally13/customerApp/blob/master/Screenshots/customerJS1.png)
+
+![customer](https://github.com/naveenamadepally13/customerApp/blob/master/Screenshots/customerJS2.png)
+
+![customer](https://github.com/naveenamadepally13/customerApp/blob/master/Screenshots/customerJS3.png)
 
 **Input:**
 
+Add Customer
 
+![add](https://github.com/naveenamadepally13/customerApp/blob/master/Screenshots/add_input.png)
+
+Read Customer
+
+![read](https://github.com/naveenamadepally13/customerApp/blob/master/Screenshots/read_input.png)
+
+Update Customer
+
+![update](https://github.com/naveenamadepally13/customerApp/blob/master/Screenshots/update_input.png)
+
+Delete Customer
+
+![delete](https://github.com/naveenamadepally13/customerApp/blob/master/Screenshots/delete_input.png)
+
+List Customers
+
+![list](https://github.com/naveenamadepally13/customerApp/blob/master/Screenshots/list_input.png)
 
 **Output:**
 
+Add Customer
 
+![add](https://github.com/naveenamadepally13/customerApp/blob/master/Screenshots/add_output.png)
+
+Read Customer
+
+![read](https://github.com/naveenamadepally13/customerApp/blob/master/Screenshots/read_output.png)
+
+Update Customer
+
+![update](https://github.com/naveenamadepally13/customerApp/blob/master/Screenshots/update_ouput.png)
+
+Delete Customer
+
+![delete](https://github.com/naveenamadepally13/customerApp/blob/master/Screenshots/delete_output.png)
+
+List Customers
+
+![list](https://github.com/naveenamadepally13/customerApp/blob/master/Screenshots/list_output.png)
 
 **Validation:**
 
 While adding new customer to JSON, we are first checking if the customer with same details is already exist in the JSON. If not, we will add the customer to JSON.
-
 
 **Contribution**
 
@@ -93,9 +136,7 @@ While adding new customer to JSON, we are first checking if the customer with sa
 
 2.Implemented Update, delete and log methods
 
-3.
-
-4.Documentation.
+3.Documentation.
 
 **Neha Navgale - 19**
 
@@ -103,10 +144,8 @@ While adding new customer to JSON, we are first checking if the customer with sa
 
 2.Implemented add, read and list methods.
 
-3.
-
-4.Documentation
+3.Documentation
 
 **Conclusion:**
 
-While working on this assignment we learned a lot about nodeJs, express, middleware, yargs, lodash
+While working on this assignment we learned about nodeJs, express, middleware, yargs and lodash
